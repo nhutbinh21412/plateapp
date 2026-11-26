@@ -1,0 +1,25 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Dataset, Training Outputs & Debug Artifacts
+plate_app/dataset/
+plate_app/runs/
+plate_app/debug/
+*.zip
+
+# Model Weights 
+*.pt
+*.onnx
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

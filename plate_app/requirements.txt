@@ -1,0 +1,8 @@
+ultralytics>=8.3.0
+opencv-python
+streamlit
+fast-plate-ocr[onnx]
+easyocr
+pytesseract
+numpy
+Pillow

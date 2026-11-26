@@ -1,0 +1,7 @@
+path: dataset/Vietnam license-plate.v1i.yolo26
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['plate']
